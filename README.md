@@ -90,6 +90,18 @@ Dieses Projekt ist Open Source. Beiträge sind jederzeit willkommen!
 **Markus Begerow**  
 Website & Links: [https://linktr.ee/markusbegerow](https://linktr.ee/markusbegerow)
 
-## Lizenz
+## License
 
-Dieses Projekt ist unter der GPL-Lizenz lizenziert. Siehe die LICENSE-Datei für Details.
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party dependencies, standards, specifications
+and schemas remain subject to their respective
+licenses and terms of use.
+
+## Author
+
+[Markus Begerow](https://www.markus-begerow.de/)
+
+Strategic Advisor for Data, AI and Blockchain
